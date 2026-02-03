@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.env
+
+# Docker
+**/volumes/
+**/data/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# SSH
+*.pem
+*.key
+
